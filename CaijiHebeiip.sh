@@ -93,7 +93,7 @@ mkdir -p ip txt template
 case $city_choice in
     1)
         city="Hebei_dianxin"
-        stream="rtp/239.253.92.173:6003"
+        stream="rtp/239.254.200.18:6000"
         ;;
     2)
         city="Beijing_dianxin"
